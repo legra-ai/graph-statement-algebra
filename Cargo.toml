@@ -1,0 +1,42 @@
+[package]
+name = "graph-statement-algebra"
+version = "0.0.1"
+description = "Logical algebra for graph statements: an operator tree with join, left join, union, filter, project, distinct and slice"
+authors = ["Jacobus Geluk <jacobus.geluk@dataroad.com>"]
+edition = "2024"
+rust-version = "1.89"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/legra-ai/graph-statement-algebra"
+homepage = "https://legra-ai.github.io/graph-statement-algebra/"
+documentation = "https://docs.rs/graph-statement-algebra"
+readme = "README.md"
+build = "build.rs"
+keywords = ["sparql", "rdf", "algebra", "query-plan", "semantic-web"]
+categories = ["data-structures"]
+include = [
+    "Cargo.toml",
+    "README.md",
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "build.rs",
+    "src/**/*.rs",
+    "tests/**/*.rs",
+]
+
+[dependencies]
+thiserror = "2"
+
+[build-dependencies]
+rhusky = "2.0.22"
+
+[lints.rust]
+missing_docs = "deny"
+unreachable_pub = "deny"
+
+[lints.rustdoc]
+missing_crate_level_docs = "deny"
+broken_intra_doc_links = "deny"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+pedantic = { level = "deny", priority = -1 }
